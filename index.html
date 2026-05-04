@@ -563,7 +563,8 @@
 																			src="https://img01.51jobcdn.com/im/2016/resume/y3.png"
 																			width="20" height="20" />
 																	</td>
-																	<td valign="top" class="txt4">educhenfriend@qq.com
+																	<td valign="top" class="txt4">
+																		educhenfriend@qq.com
 																	</td>
 																</tr>
 															</tbody>
@@ -747,11 +748,10 @@
 																			<tr>
 																				<td valign="top" class="keys">工作概述：</td>
 																				<td valign="top" class="txt1">
-																					担任后端Golang开发工程师，负责智能语音对话系统整体链路的维护与迭代工作，语音主链路改造已经私有化部署、
+																					担任后端Golang开发工程师，参与小度内部大模型chat整体链路的维护与迭代工作，以及私有化改造
 																				</td>
 																			</tr>
 																		</tbody>
-
 																	</table>
 																</td>
 															</tr>
@@ -763,27 +763,20 @@
 																				<td valign="top" class="keys">工作项目：</td>
 																				<td valign="top" class="txt1">
 																					主要是下面3个微服务：<br />
-																					<li>1、PlatfromBanking
-																						(Aladin银行APP和管理后台后端)</li>
+																					<li>1、语音主链路改造与迭代</li>
 																					其中，2023年度整个CX部门管理后台大部分功能是我支持的，例如1：预定配置功能，将原来管理后台可以配置Aladin银行APP各种配置功能提升为支持预定配置，
 																					管理后台可以选择配置生效的时间段，只在时间段内有效；例如2：横幅管理模块，后台可以创建模板横幅并添加对应模板下的横幅，这些模板将在Aladin银行
 																					的APP首页显示；例如3：优化和实现特定银行用户信息管理，底层银行管理使用的是Mambu，根据个性化的需要组合Mambu的API完成业务需求。例如4：目前正在做的
 																					是去Mambu，将整体业务逻辑向内部服务实现过渡；等、
-																					<li>2、AuthPlatform (内外用户统一认证授权中心)
-																					</li>
+																					<li>2、小度手表日常维护</li>
 																					其中，我做了核心工作集成Keyclock实现单点登录，完成用户在不同APP应用下
 																					Seesion唯一，可以同时禁用不同应用下用户的会话或者根据不同的策略禁用会话。等、
-																					<li>3、Notification (统一通知分发中心)</li>
-																					其中，前期我接入了大部分Email、SMS供应商，并实现根据收件人对应策略不同收件人通过不同供应商发送；
-																					将所有channel和所有类型和不同调用来源通知方法封装集成方法，并支持可以通过任意收件人信息向其发送任意类型的通知（用户注册前提下），
-																					若用户处于未完成注册期也应该可以使用其特定收件人信息向其发送特定类型信息；<br />
-																					后期我做了对整个服务优化重构，将原来单一的PubSub消息队列Topic根据不同业务、来源、和通知模板进行分类，极大了优化了集中资金交易时
-																					用户通知（SMS、Email、Push、whatAPP）延时的情况，支持了用户个性化设置通知首选项的功能，协助自动化测试团队实现服务白名单功能，
-																					在白名单中的测试账号手机人信息可以不实际收到通知信息而是记录，等、
+																					<li>3、语音链路下游BOT服务</li>
+																					LLM大模型服务会根据用户输入的query解析出对应的意图，然后根据意图调用对应的BOT服务，BOT服务会根据意图调用对应的API接口，API接口会返回对应的答案。
+																					从百度现有的主干服务中拆分出天气、音乐等BOT服务，并进行私有化部署，通过API接口与主干服务进行交互，实现语音对话系统整体链路的维护与迭代工作。
 																				</td>
 																			</tr>
 																		</tbody>
-
 																	</table>
 																</td>
 															</tr>
@@ -828,7 +821,7 @@
 																	<strong>Aladin Bank</strong><span
 																		class="gray">&nbsp;</span>
 																</td>
-																<td valign="top" class="time">2023/2-至今</td>
+																<td valign="top" class="time">2023/2-2025/7</td>
 															</tr>
 															<tr>
 																<td valign="top" class="tb1 p_12" colspan="3">
@@ -850,7 +843,6 @@
 																				</td>
 																			</tr>
 																		</tbody>
-
 																	</table>
 																</td>
 															</tr>
@@ -882,7 +874,6 @@
 																				</td>
 																			</tr>
 																		</tbody>
-
 																	</table>
 																</td>
 															</tr>
